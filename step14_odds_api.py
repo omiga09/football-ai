@@ -20,7 +20,7 @@ remaining = None
 for sport, league in SPORTS.items():
     r = requests.get(
         f"https://api.the-odds-api.com/v4/sports/{sport}/odds",
-        params={"apiKey": API_KEY, "regions": "uk,eu", "markets": "h2h", "oddsFormat": "decimal"},
+        params={"apiKey": API_KEY, "regions": "eu", "markets": "h2h", "oddsFormat": "decimal"},
         timeout=30,
     )
     if r.status_code != 200:
